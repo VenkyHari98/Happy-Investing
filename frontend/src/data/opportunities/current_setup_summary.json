@@ -1,16 +1,16 @@
 {
-  "run_date": "2026-11-30",
+  "run_date": "2026-12-02",
   "watchlist_files": "[PosixPath('/home/runner/work/Happy-Investing/Happy-Investing/Source Data/Watchlist/F40.txt')]",
   "stocks_scanned": 40,
-  "candidate_count": 12,
+  "candidate_count": 8,
   "window_days": 252,
   "ma_period": 200,
   "envelope_pct": 14.0,
   "proximity_pct": 2.0,
   "signal_counts": {
-    "52W_HIGH_SELL_CANDIDATE": 3,
-    "ENVELOPE_SHORT_CANDIDATE": 9,
-    "NO_IMMEDIATE_SIGNAL": 28,
+    "52W_HIGH_SELL_CANDIDATE": 2,
+    "ENVELOPE_SHORT_CANDIDATE": 5,
+    "NO_IMMEDIATE_SIGNAL": 32,
     "ENVELOPE_LONG_CANDIDATE": 3
   },
   "fundamental_config": {
@@ -20,12 +20,10 @@
     "phase2_enabled": true
   },
   "fundamental_counts": {
-    "all_pass": 3,
-    "below_200dma": 14,
+    "all_pass": 4,
+    "below_200dma": 17,
     "pe_pass": 26,
     "s3_s5_pass": 13
   },
-  "errors": [
-    "ITC: store read/update error \u2014 Ran out of input"
-  ]
+  "errors": []
 }
