@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-10",
+  "run_date": "2026-12-11",
   "watchlist_files": "[PosixPath('/home/runner/work/Happy-Investing/Happy-Investing/Source Data/Watchlist/F40.txt')]",
   "stocks_scanned": 40,
   "candidate_count": 10,
@@ -8,10 +8,10 @@
   "envelope_pct": 14.0,
   "proximity_pct": 2.0,
   "signal_counts": {
-    "NO_IMMEDIATE_SIGNAL": 30,
     "52W_HIGH_SELL_CANDIDATE": 2,
-    "ENVELOPE_SHORT_CANDIDATE": 7,
-    "ENVELOPE_LONG_CANDIDATE": 2,
+    "ENVELOPE_SHORT_CANDIDATE": 6,
+    "NO_IMMEDIATE_SIGNAL": 30,
+    "ENVELOPE_LONG_CANDIDATE": 3,
     "52W_LOW_BUY_CANDIDATE": 1
   },
   "fundamental_config": {
@@ -21,13 +21,10 @@
     "phase2_enabled": true
   },
   "fundamental_counts": {
-    "all_pass": 5,
-    "below_200dma": 18,
+    "all_pass": 4,
+    "below_200dma": 17,
     "pe_pass": 39,
     "s3_s5_pass": 13
   },
-  "errors": [
-    "HCLTECH: store read/update error \u2014 Ran out of input",
-    "TCS: store read/update error \u2014 Ran out of input"
-  ]
+  "errors": []
 }
