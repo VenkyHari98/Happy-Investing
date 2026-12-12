@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-11",
+  "run_date": "2026-12-12",
   "stocks_scanned": 440,
   "total_found": 45,
   "filtered_low_gain_count": 392,
@@ -2336,8 +2336,8 @@
     }
   ],
   "errors": [
+    "TATAMOTORS (TATAMOTORS.NS): HTTP Error 404: ",
     "544467: no data from yfinance (NSE or BSE)",
-    "CANFINHOME: store read/update error — Ran out of input",
     "TATAMOTORS: no data from yfinance (NSE or BSE)",
     "CIGNITITEC: fundamentals fetch failed after retry",
     "GSPL: fundamentals fetch failed after retry"
