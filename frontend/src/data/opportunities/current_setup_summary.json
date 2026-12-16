@@ -9,9 +9,9 @@
   "proximity_pct": 2.0,
   "signal_counts": {
     "NO_IMMEDIATE_SIGNAL": 28,
+    "ENVELOPE_LONG_CANDIDATE": 3,
     "52W_HIGH_SELL_CANDIDATE": 3,
     "ENVELOPE_SHORT_CANDIDATE": 7,
-    "ENVELOPE_LONG_CANDIDATE": 3,
     "52W_LOW_BUY_CANDIDATE": 2
   },
   "fundamental_config": {
