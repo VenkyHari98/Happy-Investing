@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-17",
+  "run_date": "2026-12-18",
   "watchlist_files": "[PosixPath('/home/runner/work/Happy-Investing/Happy-Investing/Source Data/Watchlist/F40.txt')]",
   "stocks_scanned": 40,
   "candidate_count": 10,
@@ -8,10 +8,10 @@
   "envelope_pct": 14.0,
   "proximity_pct": 2.0,
   "signal_counts": {
-    "52W_HIGH_SELL_CANDIDATE": 3,
     "ENVELOPE_SHORT_CANDIDATE": 5,
     "NO_IMMEDIATE_SIGNAL": 30,
-    "52W_LOW_BUY_CANDIDATE": 2,
+    "52W_HIGH_SELL_CANDIDATE": 3,
+    "52W_LOW_BUY_CANDIDATE": 3,
     "ENVELOPE_LONG_CANDIDATE": 3
   },
   "fundamental_config": {
